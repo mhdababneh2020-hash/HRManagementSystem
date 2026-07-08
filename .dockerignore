@@ -1,0 +1,10 @@
+bin/
+obj/
+HRManagementSystem.Tests/
+.git/
+.vs/
+*.md
+# Never bake local secrets (JWT key, connection string, admin password) into the
+# image — configuration is supplied via environment variables at runtime
+appsettings.json
+appsettings.Development.json

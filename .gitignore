@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Sensitive configuration — contains JWT key, connection string, and admin seed password.
+# Copy appsettings.example.json to appsettings.json and fill in your values.
+appsettings.json
+appsettings.Development.json
